@@ -1,0 +1,7 @@
+# Sorties de compilation
+Debug/
+Release/
+
+# Logs et fichiers temporaires
+*.log
+*.bak
